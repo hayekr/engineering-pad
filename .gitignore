@@ -1,2 +1,5 @@
 .venv
 .idea
+.DS_STORE
+figures/
+.ipynb_checkpoints/

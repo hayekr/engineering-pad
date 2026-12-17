@@ -1,0 +1,57 @@
+## See https://matplotlib.org/stable/tutorials/introductory/customizing.html#a-sample-matplotlibrc-file
+
+# LaTeX & font embedding (Type 42 prevents Type 3 bitmap fonts in IEEE/APS PDFs)
+text.usetex: True
+text.latex.preamble: \usepackage{amsmath}\usepackage{amssymb}
+pdf.fonttype: 42
+ps.fonttype: 42
+
+# Typography (sized 1:1 for IEEE single-column ~3.5 in figures)
+font.family: serif
+font.serif: Times
+font.size: 9
+axes.labelsize: 9
+axes.titlesize: 9
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+legend.title_fontsize: 8
+
+# Figure geometry & export
+figure.figsize: 3.5, 2.3
+figure.dpi: 300
+savefig.dpi: 600
+savefig.format: pdf
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+
+# Axes, ticks, lines & grid
+axes.linewidth: 0.6
+lines.linewidth: 1.2
+lines.markersize: 4.5
+
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.major.size: 3.0
+xtick.minor.size: 1.5
+xtick.major.width: 0.6
+xtick.minor.width: 0.45
+ytick.major.size: 3.0
+ytick.minor.size: 1.5
+ytick.major.width: 0.6
+ytick.minor.width: 0.45
+
+grid.linestyle: :
+grid.linewidth: 0.4
+grid.alpha: 0.45
+
+# Legend
+legend.frameon: True
+legend.framealpha: 0.9
+legend.edgecolor: 0.8
+legend.fancybox: False
+legend.borderpad: 0.3
+legend.handlelength: 1.4
+legend.markerscale: 1.0
